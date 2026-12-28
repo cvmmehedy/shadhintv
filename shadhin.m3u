@@ -28,7 +28,7 @@ http://172.16.200.205:8088/127/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/115/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="STAR SPORTS 3in" tvg-name="STAR SPORTS 3 "tvg-logo"http://102.27.173/app/uploads/tv_image/sm/star-sports-3-hd.png " group-title="Sports",STAR SPORTS 3
-http://198.195.239.50:8095/STAR-SPORTS.3/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/Star-Sports-3/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="STAR SPORTS 3in" tvg-name="Unite8 sports 2"tvg-logo="tp://103.102.27.173/app/uploads/tv_image/sm/unite8-sports-2.png" group-title="Sports",Unite8 sports 2
 http://172.100.100.100:8088/101/tracks-v1a1/mono.m3u
