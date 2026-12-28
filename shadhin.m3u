@@ -74,7 +74,7 @@ http://103.102.27.173:84/Mohona-TV/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/207/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="NICK BANGLA" tvg-logo="http://172.100.100.100/assets/images/NICK.JPG.png" group-title="KIDS",NICK BANGLA
-http://198.195.239.50:8095/nick/tracks-v1a1/mono.m3u8
+http://172.16.200.205:8088/601/tracks-v1a1/mono.m3u8?
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="SONIC BANGLA" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/ffc94165e3ccffde2ade859502f5d995.png" group-title="KIDS",SONIC BANGLA
 http://172.16.200.205:8088/602/tracks-v1a1/mono.m3u8
