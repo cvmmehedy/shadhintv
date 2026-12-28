@@ -69,9 +69,6 @@ http://103.102.27.173:84/MY-TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Mohona TV" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/mohona-tv.png" group-title="Bangla",Mohona TV
 http://103.102.27.173:84/Mohona-TV/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Channel i HD" tvg-logo="https://ottking.top/app/uploads/tv_image/channel-i.png" group-title="Bangla",Channel i HD
-http://103.102.27.173:84/COLORS-BANGLA-HD/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="NICK BANGLA" tvg-logo="http://172.100.100.100/assets/images/NICK.JPG.png" group-title="KIDS",NICK BANGLA
 http://103.102.27.173:84/NICK-BANGLA/tracks-v1a1/mono.m3u8
 
@@ -121,11 +118,11 @@ http://172.16.200.205:8088/302/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol7.in" tvg-name="ZEE BANGLA HD" tvg-logo="http://172.100.100.100/assets/images/Zee-Bangla.png" group-title="India-Kolkata",ZEE BANGLA HD
 http://172.16.200.205:8088/301/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol8.in" tvg-name="Colors Bangla HD" tvg-logo="http://172.100.100.100/assets/images/Colors-Bangla.png" group-title="India-Kolkata",Colors Bangla HD
-http://103.102.27.173:84/COLORS-HD/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/COLORS-BANGLA-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol9.in" tvg-name="SONY AATH" tvg-logo="http://172.100.100.100/assets/images/Sony-Aath.png" group-title="India-Kolkata",SONY AATH
 http://172.16.200.205:8088/306/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol11.in" tvg-name="Sangeet Bangla" tvg-logo="http://ottking.top/cdn/image/Sangeet-Bangla.png" group-title="India-Kolkata",Sangeet Bangla
-http://103.102.27.173:84/Sangeet-Bangla/tracks-v1a1/mono.m3u8
+http://172.16.200.205:8088/703/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol12.in" tvg-name="JALSHA MOVIES HD" tvg-logo="http://172.100.100.100/assets/images/Jalsha-Movies.png" group-title="India-Kolkata",JALSHA MOVIES HD
 http://172.16.200.205:8088/303/tracks-v1a1/mono.m3u8
 
