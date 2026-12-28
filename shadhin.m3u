@@ -30,7 +30,7 @@ http://172.16.200.205:8088/115/tracks-v1a1/mono.m3u8
 http://103.102.27.173:84/Star-Sports-3/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="STAR SPORTS 3in" tvg-name="Unite8 sports 2"tvg-logo="tp://103.102.27.173/app/uploads/tv_image/sm/unite8-sports-2.png" group-title="Sports",Unite8 sports 2
-http://172.100.100.100:8088/101/tracks-v1a1/mono.m3u
+http://103.102.27.173:84/Unite8-sports-2/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="A SPORTS HD.in" tvg-name="A SPORTS HD" tvg-logo="http://172.100.100.100/assets/images/Asports.png" group-title="Sports",A SPORTS HD
 http://172.16.200.205:8088/127/tracks-v1a1/mono.m3u8
@@ -48,13 +48,14 @@ http://172.16.200.205:8088/209/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/205/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Ekatoor TV" tvg-logo="http://172.100.100.100/assets/images/ektatur.png" group-title="Bangla",Ekatoor TV
-https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
+http://103.102.27.173:84/Ekatoor-TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="DBC NEWS" tvg-logo="http://172.100.100.100/assets/images/Dbc.png" group-title="Bangla",DBC NEWS
 http://172.16.200.205:8088/204/tracks-v1a1/mono.m3u8?
 
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="ATN NEWS" tvg-logo="http://172.100.100.100/assets/images/atnnews.png" group-title="Bangla",ATN NEWS
 http://172.16.200.205:8088/203/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Maasranga TV" tvg-logo="https://ottking.top/app/uploads/tv_image/macranga-tv.png" group-title="Bangla",Maasranga TV
 http://172.16.200.205:8088/206/tracks-v1a1/mono.m3u8
 
@@ -73,13 +74,18 @@ http://103.102.27.173:84/Mohona-TV/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/207/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="NICK BANGLA" tvg-logo="http://172.100.100.100/assets/images/NICK.JPG.png" group-title="KIDS",NICK BANGLA
+http://103.102.27.173:84/NICK-BANGLA/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="NICK BANGLA" tvg-logo="http://172.100.100.100/assets/images/NICK.JPG.png" group-title="KIDS",NICK
 http://172.16.200.205:8088/601/tracks-v1a1/mono.m3u8?
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="SONIC BANGLA" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/ffc94165e3ccffde2ade859502f5d995.png" group-title="KIDS",SONIC BANGLA
+http://103.102.27.173:84/SONIC-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="SONIC BANGLA" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/ffc94165e3ccffde2ade859502f5d995.png" group-title="KIDS",SONIC
 http://172.16.200.205:8088/602/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="Duronto TV" tvg-logo="https://ottking.top/app/uploads/tv_image/duranto-tv.png" group-title="KIDS",Duronto TV
-http://198.195.239.50:8095/duranta/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/Duronto-TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Discovery.us" tvg-name="Discovery Channel" tvg-logo="https://ottking.top/app/uploads/tv_image/discovery-bangla.png" group-title="Documentary",Discovery Channel
 http://172.16.200.205:8088/801/tracks-v1a1/mono.m3u8
@@ -92,19 +98,19 @@ http://172.16.200.205:8088/801/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/802/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/animal-planet-hd.png" group-title="Documentary",Animal Planet
-http://198.195.239.50:8095/animalPlanet/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/ANIMAL-PLANET-HD/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="HistoryTV18.in" tvg-name="History TV18" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/history-tv-18-hd.png" group-title="Documentary",History TV18
-http://198.195.239.50:8095/HISTORY.TV.18.HD/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/HISTORY-TV-18-HD/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="PeaceTV.sa" tvg-name="Peace TV Bangla-logo="https://i.imgur.com/1W1W1W1.png" group-title="Islamic",Peace TV BANGLA
 http://103.102.27.173:84/PEACE-TV-BANGLA/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="PeaceTVBangla.sa" tvg-name="Peace TV Bangla" tvg-logo="https://ottking.top/cdn/image/Peace-TV.png" group-title="Islamic",Peace TV Bangla
-http://198.195.239.50:8095/PEACE.TV.BANGLA.HD/index.m3u8
+http://103.102.27.173:84/PEACE-TV-BANGLA/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="MakkahLive.sa" tvg-name="Makkah Live" tvg-logo="https://ottking.top/app/uploads/tv_image/makkah-tv.png" group-title="Islamic",Makkah Live
-http://198.195.239.50:8095/MADANI.TV.HD/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/Makkah-Live/tracks-v1a1/mono.m3u8
 
 
 
@@ -120,7 +126,7 @@ http://172.16.200.205:8088/302/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol7.in" tvg-name="ZEE BANGLA HD" tvg-logo="http://172.100.100.100/assets/images/Zee-Bangla.png" group-title="India-Kolkata",ZEE BANGLA HD
 http://172.16.200.205:8088/301/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol8.in" tvg-name="Colors Bangla HD" tvg-logo="http://172.100.100.100/assets/images/Colors-Bangla.png" group-title="India-Kolkata",Colors Bangla HD
-http://172.16.200.205:8088/304/tracks-v1a1/mono.m3u8?
+http://103.102.27.173:84/COLORS-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol9.in" tvg-name="SONY AATH" tvg-logo="http://172.100.100.100/assets/images/Sony-Aath.png" group-title="India-Kolkata",SONY AATH
 http://172.16.200.205:8088/306/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol11.in" tvg-name="Sangeet Bangla" tvg-logo="http://ottking.top/cdn/image/Sangeet-Bangla.png" group-title="India-Kolkata",Sangeet Bangla
@@ -135,12 +141,12 @@ http://172.100.100.100:8088/405/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/403/tracks-v1a1/mono.m3u8?
 
 #EXTINF:-1 tvg-id="Hin10.in" tvg-name="Sony Max" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-max-hd.png" group-title="Hindi",Sony Max
-http://198.195.239.50:8095/SONY.MAX.HD/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/SONY-MAX-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Hin11.in" tvg-name="Zee Cinema" tvg-logo="http://172.100.100.100/assets/images/Zee-Cinema.png" group-title="Hindi",Zee Cinema
 http://172.16.200.205:8088/406/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Hin12.in" tvg-name="Star Gold" tvg-logo="http://172.100.100.100/assets/images/Star-Gold.png" group-title="Hindi",Star Gold
 http://172.16.200.205:8088/402/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Hin13.in" tvg-name="Colors Cineplex" tvg-logo="https://ottking.top/app/uploads/tv_image/colors-cineplex-hd-6fy0x1h11tu7.png" group-title="Hindi",Colors Cineplex
-http://198.195.239.50:8095/COLORS.CINEPLEX.HD/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/COLORS-CINEPLEX-HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Hin14.in" tvg-name="PICTURS HD" tvg-logo="http://172.100.100.100/assets/images/And%20Picture1664973301.png" group-title="Hindi",PICTURS HD
-http://172.100.100.100:8088/407/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/PICTURS-HD/tracks-v1a1/mono.m3u8
