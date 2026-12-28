@@ -77,20 +77,20 @@ http://172.16.200.205:8088/207/tracks-v1a1/mono.m3u8
 http://198.195.239.50:8095/nick/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="SONIC BANGLA" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/ffc94165e3ccffde2ade859502f5d995.png" group-title="KIDS",SONIC BANGLA
-http://198.195.239.50:8095/SONIC/tracks-v1a1/mono.m3u8
+http://172.16.200.205:8088/602/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="Duronto TV" tvg-logo="https://ottking.top/app/uploads/tv_image/duranto-tv.png" group-title="KIDS",Duronto TV
 http://198.195.239.50:8095/duranta/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Discovery.us" tvg-name="Discovery Channel" tvg-logo="https://ottking.top/app/uploads/tv_image/discovery-bangla.png" group-title="Documentary",Discovery Channel
-http://172.100.100.100:8088/801/tracks-v1a1/mono.m3u8
+http://172.16.200.205:8088/801/tracks-v1a1/mono.m3u8
 
 
 
 
 
 #EXTINF:-1 tvg-id="NationalGeographic.us" tvg-name="National Geographic" tvg-logo="https://ottking.top/app/uploads/tv_image/nat-geo-bangla.png" group-title="Documentary",National Geographic
-http://198.195.239.50:8095/NATGEO.HD/tracks-v1a1/mono.m3u8
+http://172.16.200.205:8088/802/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/animal-planet-hd.png" group-title="Documentary",Animal Planet
 http://198.195.239.50:8095/animalPlanet/tracks-v1a1/mono.m3u8
