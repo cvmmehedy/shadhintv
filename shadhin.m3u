@@ -70,7 +70,7 @@ http://103.102.27.173:84/MY-TV/tracks-v1a1/mono.m3u8
 http://103.102.27.173:84/Mohona-TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Channel i HD" tvg-logo="https://ottking.top/app/uploads/tv_image/channel-i.png" group-title="Bangla",Channel i HD
-http://172.16.200.205:8088/207/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/COLORS-BANGLA-HD/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.us" tvg-name="NICK BANGLA" tvg-logo="http://172.100.100.100/assets/images/NICK.JPG.png" group-title="KIDS",NICK BANGLA
 http://103.102.27.173:84/NICK-BANGLA/tracks-v1a1/mono.m3u8
@@ -108,10 +108,6 @@ http://103.102.27.173:84/PEACE-TV-BANGLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PeaceTVBangla.sa" tvg-name="Peace TV Bangla" tvg-logo="https://ottking.top/cdn/image/Peace-TV.png" group-title="Islamic",Peace TV Bangla
 http://103.102.27.173:84/PEACE-TV-BANGLA/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="MakkahLive.sa" tvg-name="Makkah Live" tvg-logo="https://ottking.top/app/uploads/tv_image/makkah-tv.png" group-title="Islamic",Makkah Live
-http://103.102.27.173:84/Makkah-Live/tracks-v1a1/mono.m3u8
-
-
 
 
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="STAR MOVIES HD" tvg-logo="http://172.100.100.100/assets/images/Star-Movie.png",STAR MOVIES HD
@@ -134,7 +130,7 @@ http://103.102.27.173:84/Sangeet-Bangla/tracks-v1a1/mono.m3u8
 http://172.16.200.205:8088/303/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Hin6.in" tvg-name="Colors TV" tvg-logo="http://172.100.100.100/assets/images/Colors-Hindi.png",Colors TV
-http://172.100.100.100:8088/405/tracks-v1a1/mono.m3u8
+http://103.102.27.173:84/COLORS-HD/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Hin10.in" tvg-name="Sony Entertainmnt HD" tvg-logo="http://172.100.100.100/assets/images/Sony%20Entertainment.png" group-title="Hindi",Sony Entertainmnt HD
 http://172.16.200.205:8088/403/tracks-v1a1/mono.m3u8?
