@@ -124,7 +124,7 @@ http://172.16.200.205:8088/306/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol11.in" tvg-name="Sangeet Bangla" tvg-logo="http://ottking.top/cdn/image/Sangeet-Bangla.png" group-title="India-Kolkata",Sangeet Bangla
 http://172.16.200.205:8088/703/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kol12.in" tvg-name="JALSHA MOVIES HD" tvg-logo="http://172.100.100.100/assets/images/Jalsha-Movies.png" group-title="India-Kolkata",JALSHA MOVIES HD
-http://172.16.200.205:8088/303/tracks-v1a1/mono.m3u8
+http://172.16.200.205:8088/501/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Hin6.in" tvg-name="Colors TV" tvg-logo="http://172.100.100.100/assets/images/Colors-Hindi.png",Colors TV
 http://103.102.27.173:84/COLORS-HD/tracks-v1a1/mono.m3u8
